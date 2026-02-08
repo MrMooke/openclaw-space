@@ -5,3 +5,6 @@ git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/MrMooke/openclaw-space.git
 git push -u origin main
+
+# 启动 OpenClaw
+openclaw gateway --verbose
